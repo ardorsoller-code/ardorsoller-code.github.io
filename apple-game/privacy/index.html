@@ -13,17 +13,24 @@
 
   <section id="en" lang="en">
     <h1>Ten Apples<br>Privacy Policy</h1>
-    <p class="date">Effective date: 2026-12-23</p>
+    <p class="date">Effective date: 2026-12-24</p>
     <p>Claudia Games ("we") respects the privacy of people who use the Ten Apples app ("the app", 사과게임 in Korean).</p>
 
     <h2>1. Information we collect</h2>
-    <p>We do not collect personal information such as your name, contact details or location, and we do not send any data to our own servers (we have none). Your scores, tickets, the number of apples you have collected, the background you picked, daily challenge records, the board you are playing, your settings, how many rounds you have finished, when the app last asked for a review, whether it has asked about notifications, and the times you tapped ads (used only to pause ads for a while after many taps) are stored on your device. If Android backup is turned on in your device settings, Android may back up this app data to your own Google account or copy it to a new device when you move; we cannot see it. Uninstalling the app removes the data from the device. If you email us from the app's Contact us menu, we use your email address and message only to reply.</p>
+    <p>We do not collect your real name, contact details or location. The only feature that sends data to our server is the world ranking described in section 3, and it is optional. Your scores, tickets, the number of apples you have collected, the background you picked, daily challenge records, the board you are playing, your settings, how many rounds you have finished, when the app last asked for a review, whether it has asked about notifications, your ranking ID and nickname, and the times you tapped ads (used only to pause ads for a while after many taps) are stored on your device. If Android backup is turned on in your device settings, Android may back up this app data to your own Google account or copy it to a new device when you move; we cannot see it. Uninstalling the app removes the data from the device. Data stored by the world ranking on our server is handled as described in section 3. If you email us from the app's Contact us menu, we use your email address and message only to reply.</p>
 
     <h2>2. Advertising</h2>
     <p>The app shows ads from Google AdMob. To serve and measure ads and to prevent fraud, AdMob may collect your device's advertising ID and other device identifiers (such as the app set ID), approximate location based on IP address, app interactions, crash logs and diagnostic information. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. You can reset your advertising ID or opt out of personalized ads in your device settings. Users in the EEA, the UK and Switzerland are asked for consent before the first ad is shown, and can change or withdraw that choice at any time. In US states with applicable privacy laws, you can opt out of the sale or sharing of the information AdMob collects for personalized ads. In both cases, open Settings &gt; <b>Ad privacy choices</b> in the app while connected to the internet.</p>
 
-    <h2>3. Leaderboards (Google Play Games)</h2>
-    <p>Leaderboards are turned off in the current version of the app: it does not sign in to Google Play Games or post scores. When leaderboards are turned on in a version of the app, it uses Google Play Games services for world leaderboards. If you are signed in to Play Games, your Play Games gamer ID (gamer name and avatar) is shared with the app, your score is posted automatically when a game ends, and posted scores are stored by Google and shown on the leaderboards according to your Play Games profile settings. Google Play Games services also collects analytics and diagnostic information to keep the service working. See the <a href="https://developer.android.com/games/pgs/data-collection">Play Games services data disclosure</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. You can play without signing in, and you can manage or delete your Play Games profile in the Play Games app or your Google account.</p>
+    <h2>3. World ranking</h2>
+    <p>The world ranking is available in version 1.0.6 and later. Earlier versions do not connect to our server.</p>
+    <p><b>When the app connects.</b> The app connects to our server when you open the ranking, to load it, and when you tap Join with a typed nickname, to check that it is allowed. After you join, it also connects when a standard round beats your best of the week, to send that round; when you open or return to the app, to send a round that could not be sent earlier; and when you leave the ranking. It also connects when you report a nickname. Your nickname and scores are stored only if you join. You can play the game without joining.</p>
+    <p><b>What is sent.</b> After you join, the app sends a random ID made by the app, how many times you have joined, your nickname and the record of the round (board number, the groups you picked and when, and the version of the rules). The server works out your score from that record. While you are in the ranking, the ID is also sent when the board is loaded, to show your place. A report sends only the value that marks the entry and the reason.</p>
+    <p><b>What is stored.</b> The server stores one-way hashes of the ID and of the records, the date each record arrived, your nickname, your best score this week and of all time with the time you set it, the date of your last score, how many times you have joined, and a value that tells entries on the board apart. Anyone in the world can see your nickname and scores together with that value. Please do not use your real name or contact details as a nickname. We do not store your IP address in our database. Our server keeps it in memory for about a minute, only to limit excessive requests. Cloudflare handles it to deliver requests under <a href="https://www.cloudflare.com/privacypolicy/">its own privacy policy</a>.</p>
+    <p><b>Deletion and retention.</b> Tap <b>Leave the ranking</b> in the ranking settings to delete your nickname and scores from the server. They disappear from other players' screens within a few minutes. If the app cannot reach the server it will tell you; please try again later. They are also deleted after a year without a new score. Please leave the ranking before you uninstall the app, because the ID is removed with it. If you have already uninstalled it, email us your nickname and score, and we will delete the entry if we can confirm which one is yours. The hashes that stop a record from being used twice are deleted after 60 days, and are no longer linked to you once you leave. The hash of an ID that left is kept for one year, so that a late score or an old device with the same ID does not bring the entry back. If a nickname is reported, we keep that nickname, the reason, the date and the number of reports for 30 days, even if that player leaves, and do not store who reported it. Blocked nicknames and the hashed IDs of players removed for fake scores are kept for one year. Expired data is deleted once a day.</p>
+    <p><b>Server and transfer abroad.</b> We use Cloudflare, Inc. (101 Townsend St., San Francisco, CA 94107, USA, <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>) to run the server and keep the data for us. It handles the information described above and your IP address only to provide the server, for the retention periods above. The information is sent over an encrypted internet connection each time you use the ranking. The database was created in the Asia-Pacific region and was handled in Singapore as of December 2026. Requests are handled at a Cloudflare data center near you, so they may pass through other countries. If you do not want this transfer, do not join or open the ranking, or leave the ranking if you have joined. The rest of the game works the same.</p>
+    <p><b>Safeguards.</b> Data is encrypted in transit, IDs are stored only as one-way hashes, and only Claudia Games can manage the server.</p>
+    <p><b>Version 1.0.5 and earlier.</b> These versions contain the Google Play Games services SDK. Their leaderboards are turned off, so the app does not sign in or post scores, but the SDK may collect analytics and diagnostic information when the app starts. See the <a href="https://developer.android.com/games/pgs/data-collection">Play Games services data disclosure</a>. The SDK was removed in version 1.0.6.</p>
 
     <h2>4. Notifications, sharing, reviews and updates</h2>
     <p>If you allow notifications, the app schedules reminders on your device, for example when your tickets are full, or in the evening when you have not played the daily challenge yet. They are created and kept on your device and nothing is sent anywhere. You can turn them off in the app settings or in your device settings. When you tap Share, the app opens your device's share menu with a line about your score and the app's Google Play address, and it goes only to the app and people you choose. When the app starts, it asks Google Play whether a newer version is available. Review requests and app updates are shown by Google Play inside the app; Google handles them under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>, and we do not receive who wrote a review from the app.</p>
@@ -35,34 +42,42 @@
     <p>If this policy changes, we will post the update on this page and change the effective date.</p>
 
     <h2>7. Contact</h2>
-    <p><a href="mailto:ardor.soller@gmail.com">ardor.soller@gmail.com</a></p>
+    <p>To ask about your data, or to have it corrected or deleted: Claudia Games privacy contact, <a href="mailto:ardor.soller@gmail.com">ardor.soller@gmail.com</a></p>
   </section>
 
   <section id="ko" lang="ko">
     <h1>사과게임<br>개인정보처리방침</h1>
-    <p class="date">시행일: 2026-12-23</p>
-    <p>Claudia Games(이하 '개발자')는 사과게임 앱(이하 '앱')을 쓰는 분의 개인정보를 소중히 다뤄요.</p>
+    <p class="date">시행일: 2026-12-24</p>
+    <p>Claudia Games(이하 '개발자')는 사과게임 앱(이하 '앱') 이용자의 개인정보를 소중히 다룹니다.</p>
 
-    <h2>1. 개발자가 모으는 정보</h2>
-    <p>개발자는 이름, 연락처, 위치 같은 개인정보를 모으지 않고, 개발자의 서버로 아무것도 보내지 않아요(개발자 서버는 없어요). 점수, 티켓, 모은 사과 수, 고른 배경, 오늘의 도전 기록, 하던 판, 설정, 마친 판 수, 리뷰를 마지막으로 청한 시각, 알림을 물어봤는지, 광고를 누른 시각(많이 누르면 광고를 잠시 쉬는 데만 써요)은 기기 안에 저장돼요. 기기 설정에서 안드로이드 백업을 켜 두었다면 안드로이드가 이 앱 데이터를 사용자 본인의 Google 계정에 백업하거나 새 기기로 옮길 때 함께 옮길 수 있고, 개발자는 이것을 볼 수 없어요. 앱을 지우면 기기에서 함께 지워져요. 앱의 [문의하기]로 메일을 보내면 그 주소와 내용은 답장하는 데만 써요.</p>
+    <h2>1. 개발자가 수집하는 정보</h2>
+    <p>개발자는 이용자의 실명, 연락처, 위치를 수집하지 않습니다. 개발자의 서버로 정보를 보내는 기능은 3절의 세계 랭킹뿐이며, 참여는 선택 사항입니다. 점수, 티켓, 모은 사과 수, 선택한 배경, 오늘의 도전 기록, 진행 중인 판, 설정, 마친 판 수, 리뷰를 마지막으로 요청한 시각, 알림 권한을 요청했는지 여부, 랭킹 번호와 닉네임, 광고를 누른 시각(많이 누르면 광고를 잠시 중단하는 데에만 사용)은 기기 안에 저장됩니다. 기기 설정에서 안드로이드 백업을 켠 경우 안드로이드가 이 앱 데이터를 이용자 본인의 Google 계정에 백업하거나 새 기기로 옮길 때 함께 옮길 수 있으며, 개발자는 이를 볼 수 없습니다. 앱을 삭제하면 기기에 저장된 데이터도 함께 삭제됩니다. 세계 랭킹이 서버에 저장한 기록은 3절에 따라 처리합니다. 앱의 [문의하기]로 메일을 보내면 그 주소와 내용은 답장하는 데에만 사용합니다.</p>
 
     <h2>2. 광고</h2>
-    <p>앱은 Google AdMob 광고를 보여 줘요. AdMob은 광고를 보여 주고 성과를 재고 부정 사용을 막기 위해 기기의 광고 ID와 앱 세트 ID 같은 기기 식별자, 대략적인 위치(IP 주소 기준), 앱 사용 기록, 앱이 멈춘 기록과 오류 정보를 모을 수 있어요. 자세한 내용은 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google이 앱의 정보를 사용하는 방법</a>을 따라요. 기기 설정에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수 있어요. 유럽 경제 지역, 영국, 스위스에서는 첫 광고를 보여 주기 전에 광고 동의를 묻고, 고른 것은 언제든 바꾸거나 거둘 수 있어요. 개인정보 보호법이 있는 미국의 일부 주에서는 AdMob이 모은 정보를 맞춤 광고를 위해 판매하거나 공유하는 것을 거부할 수 있어요. 두 경우 모두 인터넷에 연결된 상태에서 앱 설정의 <b>광고 동의 관리</b>를 열면 돼요.</p>
+    <p>앱은 Google AdMob 광고를 표시합니다. AdMob은 광고를 표시하고 성과를 측정하며 부정 사용을 막기 위해 기기의 광고 ID와 앱 세트 ID 같은 기기 식별자, 대략적인 위치(IP 주소 기준), 앱 사용 기록, 비정상 종료 기록과 오류 정보를 수집할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google이 앱의 정보를 사용하는 방법</a>에서 확인할 수 있습니다. 기기 설정에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수 있습니다. 유럽 경제 지역, 영국, 스위스에서는 첫 광고를 표시하기 전에 광고 동의를 요청하며, 선택한 내용은 언제든지 변경하거나 철회할 수 있습니다. 개인정보 보호법이 있는 미국의 일부 주에서는 AdMob이 수집한 정보를 맞춤 광고를 위해 판매하거나 공유하는 것을 거부할 수 있습니다. 두 경우 모두 인터넷에 연결된 상태에서 앱 설정의 <b>광고 동의 관리</b>를 이용해 주십시오.</p>
 
-    <h2>3. 순위표 (Google Play 게임즈)</h2>
-    <p>지금 판은 순위표가 꺼져 있어 Google Play 게임즈에 로그인하거나 점수를 올리지 않아요. 순위표가 켜진 판에서는 앱이 세계 순위표에 Google Play 게임즈 서비스를 써요. Play 게임즈에 로그인되어 있으면 Play 게임즈 게이머 ID(게이머 이름과 아바타)가 앱에 공유되고, 판이 끝날 때 점수가 자동으로 올라가고, 올라간 점수는 Google이 보관해 Play 게임즈 프로필 공개 설정에 따라 순위표에 보여 줘요. Google Play 게임즈 서비스는 서비스를 유지하려고 분석 정보와 오류 정보도 모아요. 자세한 내용은 <a href="https://developer.android.com/games/pgs/data-collection?hl=ko">Play 게임즈 서비스 데이터 공개</a>와 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>을 따라요. 로그인하지 않아도 게임을 할 수 있고, Play 게임즈 앱이나 Google 계정에서 프로필을 관리하거나 지울 수 있어요.</p>
+    <h2>3. 세계 랭킹</h2>
+    <p>세계 랭킹은 1.0.6 버전부터 제공합니다. 그 이전 버전은 개발자의 서버에 접속하지 않습니다.</p>
+    <p><b>접속하는 때.</b> 랭킹 화면을 열면 순위를 받기 위해, 직접 쓴 닉네임으로 [참여하기]를 누르면 사용할 수 있는 닉네임인지 확인하기 위해 앱이 개발자의 서버에 접속합니다. 참여한 뒤에는 기본 게임에서 이번 주 최고 점수를 넘었을 때 그 기록을 보내고, 보내지 못한 기록이 있으면 앱을 켜거나 앱으로 돌아올 때 다시 보냅니다. 랭킹에서 나갈 때와 닉네임을 신고할 때에도 접속합니다. 닉네임과 점수는 참여한 경우에만 저장합니다. 참여하지 않아도 게임을 이용할 수 있습니다.</p>
+    <p><b>보내는 정보.</b> 참여한 뒤에는 앱이 만든 임의의 번호, 몇 번째 참여인지, 닉네임, 기본 게임의 기록(판 번호, 묶은 자리와 시각, 규칙 버전)을 서버로 보내고, 서버는 그 기록으로 점수를 계산합니다. 참여 중에는 내 순위를 표시하기 위해 순위를 받을 때에도 번호를 보냅니다. 신고할 때에는 순위표의 줄을 구별하는 값과 사유만 보냅니다.</p>
+    <p><b>저장하는 정보.</b> 서버에는 번호와 기록을 되돌릴 수 없게 바꾼 값(해시), 기록을 받은 날짜, 닉네임, 이번 주와 전체 최고 점수와 그 점수를 세운 시각, 마지막으로 점수를 올린 날짜, 몇 번째 참여인지, 순위표의 줄을 구별하는 값이 저장됩니다. 닉네임과 점수는 줄을 구별하는 값과 함께 전 세계 누구나 볼 수 있으므로, 실명이나 연락처를 닉네임으로 쓰지 마십시오. 접속 주소(IP)는 데이터베이스에 저장하지 않습니다. 개발자의 서버는 지나치게 많은 요청을 막기 위해 1분가량 메모리에만 두며, Cloudflare는 요청을 전달하기 위해 <a href="https://www.cloudflare.com/privacypolicy/">자체 개인정보처리방침</a>에 따라 처리합니다.</p>
+    <p><b>삭제와 보관 기간.</b> 앱의 랭킹 설정에서 <b>랭킹 나가기</b>를 누르면 서버의 닉네임과 점수가 삭제되며, 다른 이용자의 화면에서는 몇 분 안에 사라집니다. 서버에 연결되지 않으면 앱이 알려 드리며, 이때는 나중에 다시 눌러 주십시오. 1년 동안 점수를 올리지 않아도 삭제됩니다. 앱을 삭제하면 번호도 함께 지워지므로, 삭제하기 전에 랭킹에서 나가 주십시오. 이미 삭제했다면 닉네임과 점수를 메일로 알려 주십시오. 본인의 기록임을 확인할 수 있으면 찾아 삭제합니다. 같은 기록을 다시 쓰지 못하게 하는 값은 60일 뒤 삭제되며, 나가면 누구의 것인지 알 수 없게 됩니다. 나간 번호의 해시는 늦게 도착한 기록이나 같은 번호를 가진 옛 기기 때문에 다시 올라가지 않도록 1년 동안 저장합니다. 닉네임을 신고하면 그 닉네임과 사유, 날짜, 횟수를 30일 동안 저장하고 신고한 사람은 저장하지 않습니다. 신고된 닉네임은 그 이용자가 나가도 30일까지 남습니다. 사용을 막은 닉네임과, 조작한 기록 때문에 막은 번호의 해시는 1년 동안 저장합니다. 기간이 지난 것은 하루에 한 번 삭제합니다.</p>
+    <p><b>서버와 국외 이전.</b> 개발자는 서버 운영과 데이터 보관을 Cloudflare, Inc.(101 Townsend St., San Francisco, CA 94107, USA, <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>)에 맡깁니다. 이는 이용자가 이용하는 랭킹을 제공하기 위해 필요한 처리위탁과 보관이며, 개인정보 보호법 제28조의8제1항제3호에 따라 아래 내용을 공개합니다.</p>
+    <p>이전되는 항목: 위 '보내는 정보', '저장하는 정보'와 접속 주소(IP). 이전되는 국가: 데이터베이스는 아시아 태평양 지역에 만들었고 2026년 12월 현재 싱가포르에서 처리됩니다. 요청은 이용자와 가까운 Cloudflare 데이터센터에서 처리되므로 다른 나라를 거칠 수 있습니다. 시기와 방법: 랭킹을 이용할 때마다 암호화된 인터넷 통신으로 전송합니다. 이용 목적과 보유 기간: 랭킹 서버의 운영과 보관, 위 '삭제와 보관 기간'과 같습니다. 거부하는 방법과 효과: 랭킹 화면을 열지 않거나 참여하지 않으면 됩니다. 이미 참여했다면 <b>랭킹 나가기</b>를 이용해 주십시오. 랭킹을 이용할 수 없을 뿐, 다른 기능은 그대로 이용할 수 있습니다.</p>
+    <p><b>안전 조치.</b> 통신은 암호화하고, 번호는 되돌릴 수 없는 해시로만 저장하며, 서버 관리는 Claudia Games만 할 수 있습니다.</p>
+    <p><b>1.0.5 버전과 그 이전.</b> 이 버전들에는 Google Play 게임즈 서비스 SDK가 들어 있습니다. 순위표가 꺼져 있어 로그인하거나 점수를 올리지 않지만, 앱을 켤 때 SDK가 분석 정보와 오류 정보를 수집할 수 있습니다. 자세한 내용은 <a href="https://developer.android.com/games/pgs/data-collection?hl=ko">Play 게임즈 서비스 데이터 공개</a>에서 확인할 수 있습니다. 1.0.6 버전에서 이 SDK를 뺐습니다.</p>
 
     <h2>4. 알림, 공유, 리뷰, 업데이트</h2>
-    <p>알림을 허락하면 앱이 기기 안에 알림을 예약해요. 예를 들어 티켓이 다 찼을 때나, 오늘의 도전을 아직 하지 않은 날 저녁이에요. 알림은 기기 안에서 만들어지고 어디로도 보내지 않아요. 앱 설정이나 기기 설정에서 끌 수 있어요. [공유하기]를 누르면 점수 한 줄과 앱의 Google Play 주소가 담긴 기기의 공유 창이 열리고, 사용자가 고른 앱과 사람에게만 가요. 앱을 켤 때 Google Play에 새 판이 있는지 물어요. 리뷰 요청과 앱 업데이트는 Google Play가 앱 안에 띄우고, Google이 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>에 따라 다뤄요. 개발자는 앱에서 누가 리뷰를 썼는지 받지 않아요.</p>
+    <p>알림을 허용하면 앱이 기기 안에 알림을 예약합니다. 예를 들어 티켓이 모두 충전되었을 때나, 오늘의 도전을 아직 하지 않은 날 저녁에 알립니다. 알림은 기기 안에서 만들어지며 외부로 전송되지 않습니다. 앱 설정이나 기기 설정에서 끌 수 있습니다. [공유하기]를 누르면 점수 한 줄과 앱의 Google Play 주소가 담긴 기기의 공유 창이 열리며, 이용자가 선택한 앱과 사람에게만 전달됩니다. 앱을 켤 때 Google Play에 새 버전이 있는지 확인합니다. 리뷰 요청과 앱 업데이트는 Google Play가 앱 안에 표시하며, Google이 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>에 따라 처리합니다. 개발자는 누가 리뷰를 작성했는지에 대한 정보를 앱에서 받지 않습니다.</p>
 
     <h2>5. 어린이</h2>
-    <p>앱은 만 18세 이상을 위한 것이고 어린이를 대상으로 하지 않아요.</p>
+    <p>앱은 만 18세 이상을 위한 것이며 어린이를 대상으로 하지 않습니다.</p>
 
-    <h2>6. 바뀌는 경우</h2>
-    <p>이 방침이 바뀌면 이 페이지에 알리고 시행일을 바꿔요.</p>
+    <h2>6. 방침의 변경</h2>
+    <p>이 방침이 변경되면 이 페이지에 알리고 시행일을 고칩니다.</p>
 
     <h2>7. 연락처</h2>
-    <p><a href="mailto:ardor.soller@gmail.com">ardor.soller@gmail.com</a></p>
+    <p>개인정보의 열람, 정정, 삭제 요청과 문의: Claudia Games 개인정보 담당, <a href="mailto:ardor.soller@gmail.com">ardor.soller@gmail.com</a></p>
   </section>
 </main>
 </body>
