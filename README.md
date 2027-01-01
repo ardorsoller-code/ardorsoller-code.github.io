@@ -4,7 +4,7 @@ GitHub Pages(`https://ardorsoller-code.github.io/`)로 공개되는 개발자 �
 
 - `index.html`: 스튜디오 첫 화면, 게임 목록
 - `apple-game/privacy/`: 사과게임 개인정보처리방침(영어, 한국어)
-- `pixel-coloring/privacy/`: 픽셀 오르골 개인정보처리방침(영어, 한국어)
+- `pixel-coloring/privacy/`: 픽셀 오르골 개인정보처리방침(영어, 한국어, 독일어, 이탈리아어)
 - `pinball-race/privacy/`: 핀볼 레이스 개인정보처리방침(영어, 한국어)
 - `upgrade-anything/privacy/`: 별걸 다 강화하기 개인정보처리방침(영어, 한국어). 원본은 게임 저장소의 `store/privacy-draft.html`
 - `app-ads.txt`: 애드몹 게시자 확인(도메인 맨 위에 있어야 한다)

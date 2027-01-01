@@ -13,8 +13,10 @@ p { margin: 0 0 12px; }
 .top { font-size: 15px; color: var(--ink2); margin-bottom: 24px; }
 .top a { color: var(--ink2); text-decoration: none; }
 .date { color: var(--ink2); font-size: 15px; margin-bottom: 24px; }
-.lang { display: flex; gap: 8px; margin-bottom: 40px; }
+.lang { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 40px; }
 .lang a { height: 36px; padding: 0 16px; border-radius: 999px; background: var(--surface); display: inline-flex; align-items: center; text-decoration: none; font-size: 15px; }
+/* 고운돋움에 없는 글자(ä, ö, ü, à, è)가 있는 언어는 휴대폰 글꼴로 */
+section:lang(de), section:lang(it) { font-family: system-ui, sans-serif; }
 section + section { margin-top: 72px; padding-top: 48px; border-top: 1px solid var(--line); }
 .brand { display: flex; align-items: center; gap: 13px; margin-bottom: 12px; }
 .brand svg { width: 52px; height: 52px; }
